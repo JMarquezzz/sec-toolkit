@@ -9,21 +9,17 @@ VERSION = "0.1.0"
 
 
 def banner():
-    message = "=== SECKit v0.1 === \n Justin's security toolkit"
-    print(message)
+    return f"=== SECKit v{VERSION} === \n Justin's security toolkit"
 
 def system_info():
     #print the OS, Python version, and hostname
-    info = print(platform.system() + "\n" + platform.node()+ "\n" + platform.python_version())
-    print(info)
+    return f"{platform.system()} \n {platform.node()} \n  {platform.python_version()}"
 
 
 def main():
-    if len(sys.argv) > 1:
-        banner()
-        system_info()
-    else:
-        banner()
+    print(banner())
+    if len(sys.argv) > 1 and sys.argv[1] == "info":
+        print(system_info())
 
 if __name__ == "__main__":
 	main()
