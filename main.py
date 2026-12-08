@@ -4,9 +4,6 @@ import platform
 
 VERSION = "0.1.0"
 
-""" sec-toolkit: Justin's security toolkit."""
-
-
 
 def banner():
     return f"=== SECKit v{VERSION} === \n Justin's security toolkit"
